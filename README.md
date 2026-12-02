@@ -1,6 +1,6 @@
 # electron-shadcn-react-starter
 
-Electron shadcn react starter. The app is built with Electron Forge and the Forge Vite plugin.
+🚀 Electron shadcn react starter
 
 ## Install
 

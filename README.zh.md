@@ -1,6 +1,6 @@
 # electron-shadcn-react-starter
 
-Electron shadcn react starter。构建工具是 Electron Forge 和 Forge 的 Vite 插件。
+🚀 Electron shadcn react starter
 
 ## 安装
 
